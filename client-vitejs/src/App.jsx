@@ -11,7 +11,8 @@ import {
 import { configureChains, createClient, WagmiConfig } from 'wagmi'
 import {
   polygonMumbai,
-  goerli
+  goerli,
+  localhost
 } from 'wagmi/chains'
 import { Web3Modal } from '@web3modal/react'
 
@@ -21,7 +22,7 @@ import { Web3Modal } from '@web3modal/react'
 
 export const projectId = "67a7534c23a607b73d823c05af89594a" // process.env.PROJECT_ID
 // 2. Configure wagmi client
-export const chains = [polygonMumbai,goerli]
+export const chains = [localhost,polygonMumbai,goerli]
 export const { provider } = configureChains(chains, [
   walletConnectProvider({ projectId }),
 ])
