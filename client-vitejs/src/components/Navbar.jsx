@@ -65,7 +65,7 @@ const Navbar = () => {
               <AiOutlineClose onClick={() => setToggleMenu(false)} />
             </li>
             <li className="mx-4 cursor-pointer">
-              <button className="flex flex-row items-center my-2 border-solid border-2  mr-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-md cursor-pointer h-8 w-40 place-content-center">
+              <button className="btn-contrast flex flex-row items-center my-2 border-solid border-2 mr-2 h-8 w-40 place-content-center">
                 <AiOutlineSwap
                   fontSize={20}
                   className="text-white text-center pr-1"
@@ -78,7 +78,7 @@ const Navbar = () => {
             </li>
 
             <li className="mx-4 cursor-pointer">
-              <button className="flex flex-row items-center my-2 border-solid border-2  mr-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-md cursor-pointer h-8 w-40 place-content-center">
+              <button className="btn-contrast flex flex-row items-center my-2 border-solid border-2 mr-2 h-8 w-40 place-content-center">
                 <GiMoneyStack
                   fontSize={20}
                   className="text-white text-center pr-1"
@@ -90,7 +90,7 @@ const Navbar = () => {
               </button>
             </li>
             <li className="mx-4 cursor-pointer">
-              <button className="flex flex-row items-center my-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 border-solid border-2  mr-2  rounded-md cursor-pointer h-8 w-40 place-content-center">
+              <button className="btn-contrast flex flex-row items-center my-2 border-solid border-2 mr-2 h-8 w-40 place-content-center">
                 <HiOutlineCubeTransparent
                   fontSize={20}
                   className="text-white text-center pr-1"
@@ -102,7 +102,7 @@ const Navbar = () => {
               </button>
             </li>
             <li className="mx-4 cursor-pointer">
-              <button className="flex flex-row items-center my-2 border-solid border-2  mr-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-md cursor-pointer h-8 w-40 place-content-center">
+              <button className="flex flex-row items-center my-2 border-solid border-2 mr-2 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-md cursor-pointer h-8 w-40 place-content-center">
                 <FaHammer
                   fontSize={20}
                   className="text-white text-center pr-1"

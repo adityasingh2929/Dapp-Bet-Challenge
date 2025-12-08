@@ -28,16 +28,8 @@ body {
 
 .gradient-bg-welcome {
   background-color: #130e12;
-  /* background-image: radial-gradient(
-      at 0% 0%,
-      rgba(185, 183, 46, 0.397) 0,
-      transparent 50%
-    ),
-    radial-gradient(at 50% 0%, rgb(85, 106, 47) 0, transparent 50%),
-    radial-gradient(at 100% 0%, rgba(218, 159, 32, 0.473) 0, transparent 50%); */
-    background-image: url("../assets/bitgamb.png");
-    /* background-repeat: no-repeat; */
-    background-size: cover;
+  background-image: url("../assets/imgg.png");
+  background-size: cover;
 }
 
 /* .eth-card {

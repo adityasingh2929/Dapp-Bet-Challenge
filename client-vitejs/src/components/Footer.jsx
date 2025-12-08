@@ -10,31 +10,31 @@ const Footer = () => {
         <a
           target="_blank"
           rel="noopener noreferrer"
-          href="https://twitter.com/0xferdinand"
+          href="https://twitter.com/codekaadi"
         >
           <div className="flex flex-row justify-center items-center p-1 cursor-pointer">
             <FaTwitter fontSize={25} className="text-white mr-2" />
             <p className="text-white text-sm text-center font-medium mt-2">
-              Ferdinand
+              codekaadi
             </p>
           </div>
         </a>
         <a
           target="_blank"
           rel="noopener noreferrer"
-          href="https://github.com/specialOne-coder?tab=repositories"
+          href="https://github.com/adityasingh2929?tab=repositories"
         >
           <div className="flex flex-row justify-center items-center p-1 cursor-pointer">
             <FaGithub fontSize={25} className="text-white mr-2" />
             <p className="text-white text-sm text-center font-medium mt-2">
-              SpecialOne-coder
+              adityasingh2929
             </p>
           </div>
         </a>
         <div className="flex flex-row justify-center items-center p-1 cursor-pointer">
           <FaMailBulk fontSize={25} className="text-white mr-2" />
           <p className="text-white text-sm text-center font-medium mt-2">
-            ferdiattivi@gmx.com
+            2022aditya29@gmail.com
           </p>
         </div>
       </div>
@@ -42,7 +42,7 @@ const Footer = () => {
       <div className="sm:w-[90%] w-full h-[0.25px] bg-gray-400 mt-5 " />
 
       <div className="sm:w-[90%] w-full flex justify-between items-center mt-3">
-        <p className="text-white text-left text-xs">@specialOne-coder</p>
+        <p className="text-white text-left text-xs">@adityasingh2929</p>
         <p className="text-white text-right text-xs">All rights reserved</p>
       </div>
     </div>

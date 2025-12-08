@@ -107,7 +107,7 @@ const BetCard = ({ bet }) => {
                       </div>
 
                       <div className="bg-white flex-initial w-32 border-white ml-2  rounded-lg text-white  py-5 px-1 mt-5">
-                        <button className=" text-black px-1 ">
+                        <button className=" text-black px-1">
                           <center>
                             <FaUserFriends
                               fontSize={20}
@@ -122,7 +122,7 @@ const BetCard = ({ bet }) => {
                     </div>
                     <div className="flex flex-row ">
                       <div className="bg-white flex-initial w-32 border-white  rounded-lg text-white mt-2 py-2 px-1 ">
-                        <button className=" text-black px-1 ">
+                        <button className=" text-black px-1">
                           <center>
                             <BsCalendarDate
                               fontSize={20}
@@ -137,7 +137,7 @@ const BetCard = ({ bet }) => {
                         </button>
                       </div>
                       <div className="bg-white flex-initial w-32 border-white ml-2 rounded-lg text-white mt-2 px-2 py-1">
-                        <button className="text-black ">
+                        <button className=" text-black px-1">
                           <center>
                             <BsCalendarDate
                               fontSize={20}
@@ -178,7 +178,7 @@ const BetCard = ({ bet }) => {
                     </div>
                     <div className="flex flex-row ">
                       <div className=" bg-white flex-initial w-32   border-white rounded-lg text-white mt-2 py-2 px-1 ">
-                        <button className="  text-black px-2 ">
+                        <button className=" text-black px-2">
                           <center>
                             <MdOnlinePrediction
                               fontSize={20}
